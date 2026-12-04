@@ -12,10 +12,10 @@ Radar Ciudadano
 
 ## Integrantes
 <!-- Una persona por línea: nombre — código del pasaporte del evento. Máximo cuatro personas. -->
-- Ronan Moreno — PENDIENTE_CODIGO_PASAPORTE
-- Stiven Henao — PENDIENTE_CODIGO_PASAPORTE
-- Stiven Ruiz — PENDIENTE_CODIGO_PASAPORTE
-- Victor Hernandez — PENDIENTE_CODIGO_PASAPORTE
+- Ronan Moreno — CH-556
+- Stiven Henao — CH-394
+- Stiven Ruiz — CH-540
+- Victor Hernandez — CH-868
 
 ## App en PartyRock
 <!-- Peguen la URL pública que copiaron al compartir la app. -->
